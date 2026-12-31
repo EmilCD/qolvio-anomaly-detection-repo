@@ -13,7 +13,7 @@ Reproducibility package with Python scripts and synthetic dataset generation cod
 
 1. Clone this repository and navigate into the folder:
    ```bash
-   git clone [https://github.com/EmilCD/qolvio-anomaly-detection-repo.git](https://github.com/EmilCD/qolvio-anomaly-detection-repo.git)
+   git clone https://github.com/EmilCD/qolvio-anomaly-detection-repo.git
    cd qolvio-anomaly-detection-repo
    ```
 
