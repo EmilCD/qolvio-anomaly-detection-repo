@@ -13,17 +13,34 @@ Reproducibility package with Python scripts and synthetic dataset generation cod
 
 1. Clone this repository and navigate into the folder:
    ```bash
-   git clone https://github.com/EmilCD/qolvio-anomaly-detection-repo.git
+   git clone [https://github.com/EmilCD/qolvio-anomaly-detection-repo.git](https://github.com/EmilCD/qolvio-anomaly-detection-repo.git)
    cd qolvio-anomaly-detection-repo
    ```
 
-2. Install the dependencies:
+2. *(Optional)* Create and activate a virtual environment:
+   ```bash
+   python -m venv venv
+   # On Windows:
+   .\venv\Scripts\activate
+   # On macOS/Linux:
+   source venv/bin/activate
+   ```
+
+3. Install the dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Run the scripts:
+4. Run the scripts:
    ```bash
    python prueba_comparativa.py
    python prueba.py
    ```
+
+## Expected Output Summary (Synthetic Dataset)
+
+| Model | Precision | Recall | F1-Score | Accuracy |
+| :--- | :---: | :---: | :---: | :---: |
+| **Isolation Forest** | 0.9750 | 0.9750 | 0.9750 | 0.9941 |
+| Local Outlier Factor | 0.2500 | 0.2500 | 0.2500 | 0.8235 |
+| One-Class SVM | 0.6579 | 0.6250 | 0.6410 | 0.9176 |
